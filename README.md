@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I am a student developer passionate about solving 
 
 ### 🛠️ Languages and Tools:
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,django,postgres,mysql,linux,git,vscode" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,django,postgres,mysql,linux,git,java,vscode" alt="Tech Stack" />
 </p>
 
 ---
